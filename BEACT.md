@@ -11,4 +11,5 @@ wrap our Drummachine component in MuiThemeProvider which is from Material-ui.
 * keys: to make a array consists of A-Z that detectKeyboard can use.
 
 #### componentDidMount
-* detectKeyboard(): 
+* detectKeyboard(): using [keymaster.js](https://github.com/madrobby/keymaster), 
+
