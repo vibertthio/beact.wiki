@@ -1,3 +1,14 @@
+***
+
+
+>> # **_BEACT BIAAAAATCH!!!_**
+
+
+***
+
+
+## Frontend Structure:
+
 ### index.js:
 if react-hot-loader exists, we use it and enter App.js.
 
@@ -11,5 +22,21 @@ wrap our Drummachine component in MuiThemeProvider which is from Material-ui.
 * keys: to make a array consists of A-Z that detectKeyboard can use.
 
 #### componentDidMount
-* detectKeyboard(): using [keymaster.js](https://github.com/madrobby/keymaster), 
+* detectKeyboard(): use [keymaster.js](https://github.com/madrobby/keymaster) to listen on keyboard event.  
+[a-z]: the window displays both matching animation and audio sample.  
+[space]: start the sequencer, which toggle state 'playing'.   
+[up/down]: add/subtract sequencer's BPM by 10.    
+[right/left]: load the next/previous audio sample set.    
+[shift + right/left]: load the next/previous animation set.  
+[1-8]: set sequencer's to preset schema.     
 
+* use [axios](https://github.com/mzabriskie/axios) to get and set state of patternlist, recordlist, and keyboard matching samples in [MongoDB](https://github.com/mongodb/mongo).
+
+* hide the loading Logo and display the matrix.
+
+## Animation Structure:
+
+## Audio Structure:
+* sequencer
+
+## Backend Structure:
