@@ -1,12 +1,3 @@
-***
-
-
-> # **_BEACT BIAAAAATCH!!!_**
-
-
-***
-
-
 ## Frontend Structure:
 
 ### index.js:
