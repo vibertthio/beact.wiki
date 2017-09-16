@@ -7,9 +7,7 @@ if react-hot-loader exists, we use it and enter App.js.
 wrap our Drummachine component in MuiThemeProvider which is from Material-ui.
 
 ### Drummachine.js:
-#### at global
-* fadeoutID: to hide the loading spinner after components mounted.
-* logoID: to hide the loading BEACT Logo after components mounted.
+#### global
 * keys: to make a array consists of A-Z that detectKeyboard can use.
 
 #### componentDidMount
@@ -22,8 +20,6 @@ wrap our Drummachine component in MuiThemeProvider which is from Material-ui.
 [1-8]: set sequencer's to preset schema.     
 
 * use [axios](https://github.com/mzabriskie/axios) to get and set state of patternlist, recordlist, and keyboard matching samples in [MongoDB](https://github.com/mongodb/mongo).
-
-* hide the loading Logo and display the matrix.
 
 ## Animation Structure:
 
