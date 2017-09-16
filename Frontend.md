@@ -21,8 +21,16 @@ wrap our Drummachine component in MuiThemeProvider which is from Material-ui.
 
 * use [axios](https://github.com/mzabriskie/axios) to get and set state of patternlist, recordlist, and keyboard matching samples in [MongoDB](https://github.com/mongodb/mongo).
 
+#### states:
+* currentBeat: now-playing index in the row of sequencer.
+
+
+#### functions:
+* setCurrentBeat: set the current now-playing index in the row of sequencer.
+
+
 ## Animation Structure:
 
 ## Audio Structure:
-* sequencer
+* Sequencer
 
