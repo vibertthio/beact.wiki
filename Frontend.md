@@ -1,10 +1,7 @@
 ## Frontend Structure:
 
 ### index.js:
-if react-hot-loader exists, we use it and enter App.js.
-
-### App.js:
-wrap our Drummachine component in MuiThemeProvider which is from Material-ui.
+if react-hot-loader exists, we use it and enter Drummachine.js.
 
 ### Drummachine.js:
 #### global
@@ -13,7 +10,7 @@ wrap our Drummachine component in MuiThemeProvider which is from Material-ui.
 #### componentDidMount
 * detectKeyboard(): use [keymaster.js](https://github.com/madrobby/keymaster) to listen on keyboard event.  
 [a-z]: the window displays both matching animation and audio sample.  
-[space]: start the sequencer, which toggle state 'playing'.   
+[space]: start/pause the sequencer, which toggle state 'playing'.   
 [up/down]: add/subtract sequencer's BPM by 10.    
 [right/left]: load the next/previous audio sample set.    
 [shift + right/left]: load the next/previous animation set.  
