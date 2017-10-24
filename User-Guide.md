@@ -10,5 +10,13 @@
 * [shift + right/left]: switch to next/previous animation set.  
 
 ### Sequencer:
-Each row contains an audio sample with its matching animation. 
-Clicking on the matrix in the background to form up unique
+* Each row contains an audio sample with its matching animation.  
+* Click on blocks to form up unique sequence.  
+* Samples and animations are triggered as the sequencer plays through clicked block.  
+* When the sequencer reaches the end, it loops from start again and again.  
+
+### Buttons  
+#### play/pause button: play/pause the sequencer.  
+#### clear button: clean up the sequencer.  
+#### shuffle button: randomly generate a sequencer pattern.  
+#### open sidebar.  
