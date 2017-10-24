@@ -19,4 +19,4 @@
 #### play/pause button: play/pause the sequencer.  
 #### clear button: clean up the sequencer.  
 #### shuffle button: randomly generate a sequencer pattern.  
-#### open sidebar.  
+#### menu button: open sidebar.  
