@@ -1,5 +1,7 @@
 > Beact provides you creative ways to make music and visuals interactively.  
-> You could combine keyboard-pressing with mouse-operation randomly to make it happen.  
+> You could combine keyboard-pressing with mouse-operation randomly to make it happen. 
+
+![naruto icon](https://github.com/vibertthio/beact/blob/master/src/assets/images/material-icon/narutoG2.png) 
 
 ### Keyboard:  
 * [space]: play/pause the sequencer.  
