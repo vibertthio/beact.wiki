@@ -22,14 +22,16 @@
 *** 
 
 ### Buttons:  
-![play](https://i.imgur.com/Z13jdxg.png)![pause](https://i.imgur.com/oVwB64q.png)  
 #### Play/Pause Button: Play/pause the sequencer.  
-![clear](https://i.imgur.com/7rQDyCs.png)  
+![play](https://i.imgur.com/Z13jdxg.png)![pause](https://i.imgur.com/oVwB64q.png)  
 #### Clear Button: Clean up the sequencer.  
-![shuffle](https://i.imgur.com/1Xdi2WB.png)  
+![clear](https://i.imgur.com/7rQDyCs.png)  
 #### Shuffle Button: Randomly generate a sequencer pattern.  
-![menu](https://i.imgur.com/s6sQx9n.png)  
+![shuffle](https://i.imgur.com/1Xdi2WB.png)  
 #### Menu Button: Open sidebar for advanced usage.  
+![menu](https://i.imgur.com/s6sQx9n.png)  
+
+***
 
 ### Advanced Usage:  
 
