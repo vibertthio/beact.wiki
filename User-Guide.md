@@ -4,12 +4,12 @@
 ## Basic Usage  
 
 ### Keyboard:  
-* [space]: play/pause the sequencer.  
-* [a-z]: each keystroke triggers an audio sample with an animation popping out window screen.  
-* [1-8]: each keystroke contains a sequencer preset.  
-* [up/down]: speed up/slow down the seqencer.  
-* [right/left]: switch to next/previous audio sample set.  
-* [shift + right/left]: switch to next/previous animation set.  
+* [space]: Play/Pause the sequencer.  
+* [a-z]: Each keystroke triggers an audio sample with an animation popping out window screen.  
+* [1-8]: Each keystroke contains a sequencer preset.  
+* [up/down]: Speed up/slow down the seqencer.  
+* [right/left]: Switch to next/previous audio sample set.  
+* [shift + right/left]: Switch to next/previous animation set.  
 
 ***
 
@@ -23,18 +23,18 @@
 
 ### Buttons:  
 ![play](https://i.imgur.com/Z13jdxg.png)![pause](https://i.imgur.com/oVwB64q.png)  
-#### play/pause button: play/pause the sequencer.  
+#### Play/Pause Button: Play/pause the sequencer.  
 ![clear](https://i.imgur.com/7rQDyCs.png)  
-#### clear button: clean up the sequencer.  
+#### Clear Button: Clean up the sequencer.  
 ![shuffle](https://i.imgur.com/1Xdi2WB.png)  
-#### shuffle button: randomly generate a sequencer pattern.  
+#### Shuffle Button: Randomly generate a sequencer pattern.  
 ![menu](https://i.imgur.com/s6sQx9n.png)  
-#### menu button: open sidebar for advanced usage.  
+#### Menu Button: Open sidebar for advanced usage.  
 
 ### Advanced Usage:  
 
 #### Pattern (save a list of your favourite sequences):  
-##### play pattern  
+##### Play Pattern  
 1. Make up a sequence.  
 2. Enter a name for the sequence. ex. chorus, bridge, pattern6...  
 ![pattern name input](https://i.imgur.com/tvxCD8c.png) 
@@ -47,14 +47,12 @@
 6. Clean up and pause the sequencer.  
 ![exit pattern](https://i.imgur.com/jodYlrF.png) 
 
-##### update pattern  
+##### Update Pattern  
 1. Click the item you wish to update.
 2. Modify the sequence.  
 3. Enter its new name. (optional, leave input field empty to remain the old name)  
 4. Update the pattern.  
-![update pattern](https://i.imgur.com/ssy8C55.png)  
-
-##### exit pattern mode  
+![update pattern](https://i.imgur.com/ssy8C55.png)    
 
 *** 
 
@@ -69,7 +67,7 @@
 5. Clean up and pause the sequencer.  
 ![exit chain](https://i.imgur.com/jodYlrF.png)  
 
-##### update chain  
+##### Update Chain  
 1. Click the item you wish to update. (a 'V' will show up next to selected item)  
 ![selected chain item](https://i.imgur.com/L7Tw5ov.png)  
 2. Modify the sequence.  
@@ -78,7 +76,7 @@
 4. Click + to unselect item.  
 ![plus](https://i.imgur.com/0m7x8ZK.png)  
 
-##### remove chain item  
+##### Remove Chain Item  
 1. Click the item you wish to remove. (a 'V' will show up next to selected item)  
 2. Press remove.  
 ![remove chain item](https://i.imgur.com/s9YTDf8.png)  
@@ -87,7 +85,7 @@
 ***
 
 #### Recorder:  
-##### play recorder  
+##### Play Recorder  
 1. Enter a name for new record. (required)  
 ![input record name](https://i.imgur.com/e4FucZA.png)  
 2. Press record.  
@@ -99,10 +97,9 @@
 6. Click list item to play your record.  
 7. You could stop record while playing.  
 ![stop playing record](https://i.imgur.com/84BnTxk.png)  
-8. You could remove item on list.  
+8. You could remove item on list.    
 
-  
-  
+***  
 
 > During Pattern, Chain, and Recorder mode, you could use all the keyboard features as well.  
 
