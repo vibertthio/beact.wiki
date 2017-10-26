@@ -97,7 +97,12 @@
 ![red record button](https://i.imgur.com/52RqNGZ.png)  
 5. Click the red record button to stop recording. Wait a moment and the record would show on the list.  
 6. Click list item to play your record.  
-7. You could remove item on list.  
+7. You could stop record while playing.  
+![stop playing record](https://i.imgur.com/84BnTxk.png)  
+8. You could remove item on list.  
+
+  
+  
 
 > During Pattern, Chain, and Recorder mode, you could use all the keyboard features as well.  
 
