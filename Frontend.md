@@ -1,7 +1,7 @@
 ## Frontend Structure:
 
 ### index.js:
-if react-hot-loader exists, we use it and enter Drummachine.js.
+[injectTapEventPlugin](https://github.com/zilverline/react-tap-event-plugin) & [react-hot-loader](https://github.com/gaearon/react-hot-loader)
 
 ### Drummachine.js:
 #### global
