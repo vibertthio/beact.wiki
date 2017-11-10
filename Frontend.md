@@ -23,8 +23,14 @@
 
 
 #### functions:
-* setCurrentBeat: set the current now-playing index in the row of sequencer.
+* setCurrentBeat: set the current now-playing index in the row of sequencer.  
 
+### Matrix.js:  
+* Count mouse idle time (IdleDetection.js).  
+* Hover effect on matrix elements.  
+* Render matrix elements.  
+
+***
 
 ## Animation Structure:
 
