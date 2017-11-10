@@ -3,11 +3,12 @@
 * Shape the icons on Matrix.  
 * Shape the mask shown when Sidebar Menu opened.  
 
-##### ClassName naming convention (ex. row5lur):  
-1. Find the 3rd row of Sidebar.  
+##### ClassName naming convention (ex. row5lu):  
+1. Find the 5rd row of Sidebar.  
 2. Find the most left column.  
-3. Find the upper row in this column.  
-4. It's the right button.  
+4. It's the upper button.  
+
+* (evenrow is for non-function row)  
 
 ***
 
