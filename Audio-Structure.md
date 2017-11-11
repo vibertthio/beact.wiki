@@ -1,19 +1,3 @@
-## Frontend Structure:
-
-### index.js:
-[injectTapEventPlugin](https://github.com/zilverline/react-tap-event-plugin) & [react-hot-loader](https://github.com/gaearon/react-hot-loader)
-
-### Drummachine.js:
-
-
-### Matrix.js:  
-* Count mouse idle time (IdleDetection.js).  
-* Hover effect on matrix elements.  
-* Render matrix elements.  
-
-***
-
-## Audio Structure:  
 ### Keyboard  
 We use [keymaster](https://github.com/madrobby/keymaster) to listen on keyboard event. When key event occurs, we play the matching audio sample from Multiplayer by [Tone.js](https://github.com/Tonejs/Tone.js/).  
 
