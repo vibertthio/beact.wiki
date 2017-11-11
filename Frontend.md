@@ -4,9 +4,6 @@
 [injectTapEventPlugin](https://github.com/zilverline/react-tap-event-plugin) & [react-hot-loader](https://github.com/gaearon/react-hot-loader)
 
 ### Drummachine.js:
-#### global
-* keys: to make a array consists of A-Z that detectKeyboard can use.
-
 #### componentDidMount
 * detectKeyboard(): use [keymaster.js](https://github.com/madrobby/keymaster) to listen on keyboard event.  
 [a-z]: the window displays both matching animation and audio sample.  
@@ -34,6 +31,14 @@
 
 ## Animation Structure:
 
-## Audio Structure:
-* Sequencer
+***
 
+## Audio Structure:  
+### Keyboard  
+We use [keymaster](https://github.com/madrobby/keymaster) to listen on keyboard event. When key event occurs, we play the matching audio sample from Multiplayer by [Tone.js](https://github.com/Tonejs/Tone.js/).  
+
+### Sequencer  
+#### Basic  
+#### Pattern  
+#### Chain  
+#### Recorder  
