@@ -46,5 +46,9 @@ When the sequencer starts, it plays from the first column's first element to the
 Samples from the same column sound like playing at the same time due to short processing time, while fixed notation spaning between columns makes the sample playing a beat.   
 
 #### Pattern  
+We Post the 2D array of current sequencer schema and the inputed pattern name to database, and send the data to api. Then we get them and setState to render the pattern list.  
+
+Whenever the list item is clicked, the schema of sequencer will be changed as the pattern in state.  
+
 #### Chain  
 #### Recorder  
