@@ -38,7 +38,13 @@
 We use [keymaster](https://github.com/madrobby/keymaster) to listen on keyboard event. When key event occurs, we play the matching audio sample from Multiplayer by [Tone.js](https://github.com/Tonejs/Tone.js/).  
 
 ### Sequencer  
-#### Basic  
+#### Basis  
+By 2D array, we set 16 columns with audio samples to loop through. Each column contains 8 samples, marked as 1/0 for play or not to play.  
+
+When the sequencer starts, it plays from the first column's first element to the last. Then the second column. Once it reaches the 16th column, it starts from first column again.  
+
+Samples from the same column sound like playing at the same time due to short processing time, while fixed notation spaning between columns makes the sample playing a beat.   
+
 #### Pattern  
 #### Chain  
 #### Recorder  
