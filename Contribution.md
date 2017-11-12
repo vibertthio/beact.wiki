@@ -3,7 +3,7 @@
 * Full-Stack  
 * Connecting artists  
 
-## [Scya](https://github.com/Scya597)  
+## [Scya597](https://github.com/Scya597)  
 * Backend  
 * Database  
 
