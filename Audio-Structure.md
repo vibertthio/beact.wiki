@@ -13,7 +13,7 @@ Start or stop the sequencer by the current boolean state **playing**.
 Pass +10 or -10 to the **Transport.bpm** to change the sequencer playing speed.  
 
 #### Right & Left  
-Point to the next or previous element in the array **drumUrls**, which contains different sample sets, and **loadSamples()** to change sequencer's sample set.  
+Point to the next or previous element in the array named **drumUrls**, which contains different sample sets, and **loadSamples()** to change sequencer's sample set.  
 
 ***
 
@@ -35,10 +35,10 @@ We could continually push the 2D array of sequencer schema into the array of sta
 
 #### Recorder  
 ##### Keyboard:  
-Push the keys which are played during recording with their invoking times (**Transport.seconds**) into the Array **record**, then save it in database.  
+Push the keys which are played during recording with their invoking times (**Transport.seconds**) into the array named **record**, then save it in database.  
 
 ##### Sequencer:  
-Store each column as sequencer plays through in 2D array **recordMatrix**. Once stored columns filled **recordMatrix**'s 16 elements, it would be push into the array **recordFill**, and **recordMatrix** would be cleared and continue to store played columns. They would be saved in database.  
+Store each column as sequencer plays through in 2D array **recordMatrix**. Once stored columns filled **recordMatrix**'s 16 elements, it would be push into the array named **recordFill**, and **recordMatrix** would be cleared and continue to store played columns. They would be saved in database.  
 
 Render the record list by getting the API and setState.  
 
