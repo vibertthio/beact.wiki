@@ -28,5 +28,5 @@ We listen on window size changing by [react-window-resize-listener](https://gith
 ***
 
 ### Naruto (Hidden Feature)  
-
+Send a boolean value to turn on Naruto mode, which pass new **currentSampleIndex** to **loadSamples()** and new **currentKeyAnimationsIndex** to both **setSequencerAnimations()** and **setKeyAnimation()**.  
 
