@@ -1,1 +1,1 @@
-Welcome to the beact wiki!
+![beact](https://i.imgur.com/mzE1Uug.png)
