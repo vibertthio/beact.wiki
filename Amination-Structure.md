@@ -3,6 +3,9 @@ With the help of [two.js](https://github.com/jonobr1/two.js/) and [tween.js](htt
 ***
 
 ### Setup  
+Setup the array named **animation** to store animations/animations set with parameters, which would be used by **Two** and **Tween**.  
+
+When **changeSequencerAnimations** is triggered, we reset **two** and pass the new **currentSequencerAnimationsIndex** to **setSequencerAnimations**.  
 
 ### Trigger  
 #### Keyboard  
