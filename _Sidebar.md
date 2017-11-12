@@ -1,4 +1,4 @@
-* [Home](https://github.com/vibertthio/beact/wiki/Beact)
+* [Home](https://github.com/vibertthio/beact/wiki)
 * [User Guide](https://github.com/vibertthio/beact/wiki/User-Guide)
 * Structure  
   * [Audio](https://github.com/vibertthio/beact/wiki/Audio)
