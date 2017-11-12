@@ -1,3 +1,7 @@
+In **Beact**, there are two ways generating sounds: **keyboard** and **sequencer**.  
+
+***
+
 ### Keyboard  
 #### A-Z  
 We use [keymaster](https://github.com/madrobby/keymaster) to listen on keyboard event. When key event occurs, we play the matching audio sample from Multiplayer by [Tone.js](https://github.com/Tonejs/Tone.js/).  
