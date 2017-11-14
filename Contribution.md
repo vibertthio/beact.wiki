@@ -4,6 +4,7 @@
 * Connecting artists  
 
 ## [Scya597](https://github.com/Scya597)  
+* Frontend Utilities   
 * Backend  
 * Database  
 
