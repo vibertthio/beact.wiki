@@ -9,7 +9,8 @@
 * [1-8]: Each keystroke contains a sequencer preset.  
 * [up/down]: Speed up/slow down the seqencer.  
 * [right/left]: Switch to next/previous audio sample set.  
-* [shift + right/left]: Switch to next/previous animation set.  
+* [shift + up/down]: Switch to next/previous keyboard animation set.  
+* [shift + right/left]: Switch to next/previous sequencer animation set.  
 
 ***
 
