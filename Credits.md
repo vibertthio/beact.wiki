@@ -12,6 +12,6 @@
 #### Library
 * [Two.js](https://two.js.org/)
 
-#### Artwork
+#### Artworks
 * [Vibert Thio](https://github.com/vibertthio)
-* [Yu En Lin](https://www.facebook.com/profile.php?id=100001842687286）
+* [Yu En Lin](https://www.facebook.com/profile.php?id=100001842687286)
