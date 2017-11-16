@@ -4,5 +4,14 @@ In March 2017, three students from a web seminar in National Taiwan University (
 ### Inspiration
 Inspired by the amazing [patatap](https://patatap.com/), which transforms keyboard as midi-controller, they decided to follow it but extend the features.  
 
+### Development
+
+
 ### Beact 1.0.0
-On June 29, 2017, 
+On June 29, 2017, Beact was deployed and released temporarily on [heroku](https://www.heroku.com/home). 
+
+### Extended Link
+* [Beact Official Website](https://beact.herokuapp.com/)  
+* [Beact Github](https://github.com/vibertthio/beact)
+* [Vibert's Blog](https://medium.com/@vibertthio)
+* [Yu-An's Blog](https://scyablog.blogspot.de/)
