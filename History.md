@@ -18,7 +18,7 @@ They efficiently finished the first version in a week.
 
 The first performance of Beact was on June 29, 2017 in the seminar.  
 
-### Beact 1.0.0
+### Beact 0.0.1
 On July 3, 2017, Beact was deployed and released officially on [heroku](https://www.heroku.com/home). 
 
 ### Extended Link
