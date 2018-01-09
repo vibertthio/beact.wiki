@@ -4,6 +4,7 @@
 
 #### Samples
 * [理化兄弟 pcb.com.tw](https://www.pcb.com.tw/)
+* [DUSA](https://soundcloud.com/dusafuca)
 * [stepkit](http://jxnblk.com/stepkit/?tempo=96&currentKit=1&currentBank=2&loopLength=16)
 
 ***
